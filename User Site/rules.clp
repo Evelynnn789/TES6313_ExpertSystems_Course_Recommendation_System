@@ -70,3 +70,78 @@
     (assert (recommend "Introduction to Molecular Biology"))
     (assert (recommend "Pattern Recognition"))
 )
+
+(defrule fb-finance-banking
+    (major fb)
+    (interest finance-banking)
+    =>
+    (assert (recommend "Corporate Finance"))
+    (assert (recommend "Investment Analysis"))
+    (assert (recommend "Financial Markets and Institutions"))
+    (assert (recommend "Risk Management and Insurance"))
+    (assert (recommend "International Finance"))
+    (assert (recommend "Financial Modeling"))
+    (assert (recommend "Behavioral Finance"))
+    (assert (recommend "Financial Statement Analysis"))
+    (assert (recommend "Portfolio Management"))
+)
+
+(defrule acc-accounting
+    (major acc)
+    (interest accounting)
+    =>
+    (assert (recommend "Financial Accounting"))
+    (assert (recommend "Managerial Accounting"))
+    (assert (recommend "Auditing"))
+    (assert (recommend "Taxation"))
+    (assert (recommend "Cost Accounting"))
+    (assert (recommend "Accounting Information Systems"))
+    (assert (recommend "Forensic Accounting"))
+    (assert (recommend "Governmental and Nonprofit Accounting"))
+    (assert (recommend "International Accounting"))
+)
+
+(defrule mm-marketing-management
+    (major mm)
+    (interest marketing-management)
+    =>
+    (assert (recommend "Consumer Behavior"))
+    (assert (recommend "Marketing Research"))
+    (assert (recommend "Marketing Management"))
+    (assert (recommend "Digital Marketing"))
+    (assert (recommend "Social Media Marketing"))
+    (assert (recommend "Marketing Analytics"))
+    (assert (recommend "Marketing Strategy"))
+    (assert (recommend "Brand Management"))
+    (assert (recommend "Marketing Communications"))
+)
+
+(defrule hrm-human-resources-management
+    (major hrm)
+    (interest human-resources-management)
+    =>
+    (assert (recommend "Human Resource Management"))
+    (assert (recommend "Compensation and Benefits"))
+    (assert (recommend "Training and Development"))
+    (assert (recommend "Labor Relations"))
+    (assert (recommend "Organizational Behavior"))
+    (assert (recommend "Strategic Human Resource Management"))
+    (assert (recommend "Recruitment and Selection"))
+    (assert (recommend "Performance Management"))
+    (assert (recommend "Employee Relations"))
+)
+
+(defrule ib-international-business
+    (major ib)
+    (interest international-business)
+    =>
+    (assert (recommend "International Marketing"))
+    (assert (recommend "International Finance"))
+    (assert (recommend "International Business Law"))
+    (assert (recommend "Global Supply Chain Management"))
+    (assert (recommend "International Business Strategy"))
+    (assert (recommend "International Business Negotiations"))
+    (assert (recommend "International Business Ethics"))
+    (assert (recommend "International Business Management"))
+    (assert (recommend "International Business Development"))
+)
